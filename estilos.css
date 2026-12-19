@@ -1,0 +1,137 @@
+:root {
+  --fondo: #2a1232;
+  --fondo-claro: #38194380;
+  --marfil: #f1e9dc;
+  --suave: #cdbfd2;
+  --oro: #d1a94e;
+  --linea: #5a3a66;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--marfil);
+  font-family: "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.65;
+}
+
+.contenedor {
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: 0 clamp(1.25rem, 5vw, 2.5rem);
+}
+
+/* Portada */
+.portada {
+  padding: clamp(3rem, 10vw, 7rem) 0 clamp(2.5rem, 6vw, 4rem);
+  border-bottom: 1px solid var(--linea);
+}
+
+.titulo {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  line-height: 1;
+}
+
+.siglas {
+  font-size: clamp(5rem, 22vw, 12rem);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--oro);
+}
+
+.nombre {
+  font-size: clamp(1.5rem, 5vw, 2.5rem);
+  font-weight: 500;
+}
+
+.lema {
+  margin: 1.5rem 0 0;
+  max-width: 32rem;
+  font-size: clamp(1.125rem, 2.5vw, 1.375rem);
+  color: var(--suave);
+}
+
+/* Los tres pistones del trombón */
+.pistones {
+  display: flex;
+  gap: 0.9rem;
+  margin-top: 2rem;
+}
+
+.pistones span {
+  width: 1.1rem;
+  height: 1.1rem;
+  border-radius: 50%;
+  border: 2px solid var(--oro);
+}
+
+/* Bloques */
+.bloque {
+  padding: clamp(2rem, 5vw, 3rem) 0;
+  border-bottom: 1px solid var(--linea);
+}
+
+.bloque h2 {
+  margin: 0 0 1rem;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(1.75rem, 4vw, 2.25rem);
+  font-weight: 700;
+  color: var(--oro);
+}
+
+.bloque p {
+  margin: 0;
+  max-width: 38rem;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.actuaciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.actuaciones li {
+  padding: 0.5rem 1.1rem;
+  border: 1px solid var(--oro);
+  border-radius: 999px;
+}
+
+.marchas li {
+  padding: 0.9rem 0;
+  border-top: 1px solid var(--linea);
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  font-weight: 500;
+}
+
+.marchas li:last-child {
+  border-bottom: 1px solid var(--linea);
+}
+
+/* Pie */
+.pie {
+  padding: 2rem 0 3rem;
+  color: var(--suave);
+  font-size: 1rem;
+}
+
+.pie p {
+  margin: 0;
+}
